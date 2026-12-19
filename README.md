@@ -18,7 +18,7 @@
 
 ## 🧩 Technical Skills
 
-**Languages:** Verilog · Python
+**Languages:** Verilog · Python · C++
 
 **EDA & CAD Tools:** Xilinx Vivado · Synopsys Design Compiler (DC) · Verdi · IC Compiler II (ICC2) · Cadence Virtuoso · Altium Designer
 
